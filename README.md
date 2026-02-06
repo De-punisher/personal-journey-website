@@ -2,7 +2,7 @@
 
 This website showcases my life journey, education, skills, and future goals.  
 It is fully hosted online and includes interactive and visually appealing element at 
-(https://github.com/ElvisMenge/personal-journey-website/.git)
+https://elvismenge.github.io/personal-journey-website/
 
 ## Web Hosting and Domain Name
 
