@@ -1,0 +1,39 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #13ae11;
+  margin: 0;
+}
+
+header {
+  background: #ccf10f;
+  color: rgb(117, 15, 15);
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background: #1c043e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(189, 4, 4);
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background: #08b0f8;
+  color: rgb(21, 18, 18);
+  text-align: center;
+  padding: 10px;
+}
