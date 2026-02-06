@@ -2,7 +2,7 @@
 
 This website showcases my life journey, education, skills, and future goals.  
 It is fully hosted online and includes interactive and visually appealing element at 
-(https://github.com/ElvisMenge/personal-journey-website)
+(https://github.com/ElvisMenge/personal-journey-website/.git)
 
 ## Web Hosting and Domain Name
 
@@ -24,4 +24,4 @@ Examples of web hosting services include GitHub Pages, Netlify, and traditional 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/de-punisher/personal-journey-website.git
+   git clone https://elvismenge.github.io/personal-journey-website/.git
