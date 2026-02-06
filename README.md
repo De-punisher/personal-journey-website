@@ -8,7 +8,7 @@ It is fully hosted online and includes interactive and visually appealing elemen
 
 ### 1) Domain Name
 - A domain name is the unique address of a website on the Internet. It is what users type into their browser to access a site,
--  such as www.elvismenge.com. t acts like the website’s “street address,” aking it easy for people to find and remember.
+-  such as www.elvismenge.com. t acts like the website’s “street address,” making it easy for people to find and remember.
 -  Domain names are registered through domain registrars, which ensure the name is unique and belongs to you. 
 - The website is hosted and accessible using **GitHub Pages**, which provides a free URL based on the GitHub username and repository:  
 (https://de-punisher.github.io/personal-journey-website/)
